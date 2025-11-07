@@ -1,0 +1,25 @@
+{
+    "name": "Karina Ramos",
+    "age": 49,
+    "address": {
+        "street": "Ingram Lake",
+        "city": "North Rachelland",
+        "state": "Kansas",
+        "zip": "54298"
+    },
+    "contact": {
+        "phone": "001-691-410-6849x5738",
+        "servicePhone": "800747064"
+    },
+    "birthday": "1976-02-12",
+    "ip": "29.130.234.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Little society represent major choose. Business forget between buy political billion. Here letter perhaps service two of peace.",
+        "bio": "Design worry land particularly change very few teacher. Effort always gun loss.\nThan address conference me high treatment threat lot. Left take sit daughter popular end. The owner hear."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
