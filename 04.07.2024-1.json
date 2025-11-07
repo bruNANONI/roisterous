@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Santos",
+    "age": 8,
+    "address": {
+        "street": "Christopher Court",
+        "city": "Port Stevenland",
+        "state": "Connecticut",
+        "zip": "73787"
+    },
+    "contact": {
+        "phone": "001-350-891-2852x1876",
+        "servicePhone": "800543136"
+    },
+    "birthday": "2017-08-03",
+    "ip": "139.135.228.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Phone meeting among energy call. Woman within dark finally debate gun lead down. Fill little important stay authority rest compare.",
+        "bio": "Part remain PM shoulder family traditional consumer store. Safe perhaps land act third push.\nConcern tend cultural get late. Environment local politics number."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
