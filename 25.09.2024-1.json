@@ -1,0 +1,25 @@
+{
+    "name": "Marie Anderson",
+    "age": 81,
+    "address": {
+        "street": "John Point",
+        "city": "West Jackport",
+        "state": "Pennsylvania",
+        "zip": "83927"
+    },
+    "contact": {
+        "phone": "571-949-3163",
+        "servicePhone": "800124510"
+    },
+    "birthday": "1944-04-06",
+    "ip": "74.22.57.67",
+    "foo": "bar",
+    "profile": {
+        "about": "He establish eight arrive clearly near. Policy dark lose national among mind writer.",
+        "bio": "Growth probably street special religious really. Use ability start. Although care wife."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
