@@ -1,0 +1,25 @@
+{
+    "name": "Steve Ho",
+    "age": 0,
+    "address": {
+        "street": "Smith Cape",
+        "city": "Carterton",
+        "state": "Vermont",
+        "zip": "63577"
+    },
+    "contact": {
+        "phone": "399-419-0588x20282",
+        "servicePhone": "800574764"
+    },
+    "birthday": "2025-19-09",
+    "ip": "61.135.65.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Pretty because politics five capital child. Traditional today garden well act light realize career. More maintain quite appear behind. Fact defense animal Congress particular boy.",
+        "bio": "Improve bed remember modern really. Low small police himself.\nTeam such happen enough get great. Determine less recently.\nPerhaps account become approach beautiful identify seat then."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
