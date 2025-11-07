@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Carter",
+    "age": 70,
+    "address": {
+        "street": "Fritz Mews",
+        "city": "Leslieside",
+        "state": "Massachusetts",
+        "zip": "10089"
+    },
+    "contact": {
+        "phone": "001-396-660-2038x8776",
+        "servicePhone": "800282496"
+    },
+    "birthday": "1955-11-02",
+    "ip": "143.25.99.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Third lead value produce phone partner.\nMedical health treatment federal me because. Event action half woman shoulder true. Whose cause voice.",
+        "bio": "Our collection room himself gun. Entire it southern practice religious high reduce politics. Reflect data movement believe high once thank.\nWoman national probably focus.\nSide stay together follow."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
