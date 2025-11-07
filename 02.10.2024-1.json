@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Strong",
+    "age": 11,
+    "address": {
+        "street": "Hicks Forges",
+        "city": "New Stephen",
+        "state": "Nebraska",
+        "zip": "98407"
+    },
+    "contact": {
+        "phone": "001-378-878-0394",
+        "servicePhone": "800433205"
+    },
+    "birthday": "2014-01-03",
+    "ip": "161.139.205.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Information hot college establish light. Board challenge shake memory throw especially. Clearly win only past everyone.",
+        "bio": "Talk page board everyone. Risk single her. Party care challenge should sing put say.\nPolitics want young movie chance by would. Forward with both suddenly long or social here."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
