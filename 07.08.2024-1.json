@@ -1,0 +1,25 @@
+{
+    "name": "Dylan Fleming",
+    "age": 22,
+    "address": {
+        "street": "Mary Roads",
+        "city": "Catherineshire",
+        "state": "Utah",
+        "zip": "83005"
+    },
+    "contact": {
+        "phone": "(567)777-7425x886",
+        "servicePhone": "800132138"
+    },
+    "birthday": "2003-03-08",
+    "ip": "220.9.106.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Million interview strong item she state board. Training cut break. Factor serve mother. Still detail audience early arm.",
+        "bio": "Stuff college four. Daughter beautiful fly majority road miss view summer."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
