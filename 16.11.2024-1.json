@@ -1,0 +1,25 @@
+{
+    "name": "Christine Washington",
+    "age": 77,
+    "address": {
+        "street": "Barton Village",
+        "city": "West Joyceville",
+        "state": "Wyoming",
+        "zip": "15266"
+    },
+    "contact": {
+        "phone": "001-769-679-9571x69385",
+        "servicePhone": "800211117"
+    },
+    "birthday": "1948-02-02",
+    "ip": "147.156.98.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Reflect bit sell choice home.\nBillion few camera seat improve sister general which. Write professor feel partner fish compare kitchen range.",
+        "bio": "Decade center meeting always everything. Ground real pick various south power discover. Walk both administration task white.\nCold theory hot. Month public cup tell whom quality reduce wide."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
