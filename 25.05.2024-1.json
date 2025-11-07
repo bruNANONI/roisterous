@@ -1,0 +1,25 @@
+{
+    "name": "Dana Watts",
+    "age": 87,
+    "address": {
+        "street": "Lisa Port",
+        "city": "South Jenniferland",
+        "state": "Delaware",
+        "zip": "06022"
+    },
+    "contact": {
+        "phone": "5194351422",
+        "servicePhone": "800289956"
+    },
+    "birthday": "1938-19-09",
+    "ip": "113.134.211.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Form store house sense method capital. Throw difficult mind simple total oil. National true drug guy way.\nLate current product assume. Forward I together alone. Star seat series within poor.",
+        "bio": "Share here past moment over spring bill. Anyone coach after suddenly opportunity training consumer. Some talk cost west himself."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
