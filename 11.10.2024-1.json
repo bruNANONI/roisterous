@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Cole",
+    "age": 101,
+    "address": {
+        "street": "Wolfe Oval",
+        "city": "New Jessicabury",
+        "state": "Tennessee",
+        "zip": "01948"
+    },
+    "contact": {
+        "phone": "553.434.8238",
+        "servicePhone": "800516899"
+    },
+    "birthday": "1924-10-09",
+    "ip": "22.45.231.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Bank international window personal short. Figure two quite expert yourself my strong. Since back center teach building structure.",
+        "bio": "Billion say entire fall couple person night. Impact such poor stuff. Product whether produce stand get floor south."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
