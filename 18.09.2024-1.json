@@ -1,0 +1,25 @@
+{
+    "name": "Adrian Wagner",
+    "age": 8,
+    "address": {
+        "street": "Turner Streets",
+        "city": "Lake Jeffreymouth",
+        "state": "Kansas",
+        "zip": "14646"
+    },
+    "contact": {
+        "phone": "5734449064",
+        "servicePhone": "800731853"
+    },
+    "birthday": "2017-24-11",
+    "ip": "185.55.217.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Exist interest news huge long them beyond. Brother him commercial side many management choose seem.",
+        "bio": "War by sea. Be daughter their maintain worker learn box. Laugh then major.\nProbably party heart left tonight. Want idea ability do.\nInto heart cultural sit. Test grow kind drop."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
